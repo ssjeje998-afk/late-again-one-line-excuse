@@ -10,7 +10,8 @@ Entry for the [Late Again: The One-Line Excuse-Off](https://make.fun/bounty/u-qu
 
 > Sorry I'm late — the bus left at 8:02, I ran 400 metres in dress shoes, and the lift took 6 minutes to decide it was broken.
 
-One sentence, 124 characters — inside the 1–140 character gate. A perfectly ordinary commute, escalating one mishap at a time, until even the lift gives up.
+One sentence, 124 characters — inside the 1–140 character gate.
+A perfectly ordinary commute, escalating one mishap at a time, until even the lift gives up.
 
 ## How it works
 
